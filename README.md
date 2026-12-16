@@ -5,7 +5,7 @@
 
 ## 🚀 About Me  
 🎓 B.Tech in Computer Science (2023 — 2027)  
-💡 Exploring system design + competitive programming + AI/ML 
+💡 ML Engineer
 📍 India
 
 
