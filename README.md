@@ -12,7 +12,7 @@ Final-year CS student exploring RL and open-weight models. **Open to software an
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./img/links-dark.svg"><img src="./img/links-light.svg" width="92" alt="My links"></picture>
 <a href="https://ayushkr.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/portfolio-dark.svg"><img src="./img/portfolio-light.svg" width="44" alt="Portfolio"></picture></a>
-<a href="mailto:hello@ayushkr.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/email-dark.svg"><img src="./img/email-light.svg" width="44" alt="Email"></picture></a>
+<a href="mailto:ayushsingh36582@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/email-dark.svg"><img src="./img/email-light.svg" width="44" alt="Email"></picture></a>
 <a href="https://www.linkedin.com/in/ayush-kumar1010/"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/linkedin-dark.svg"><img src="./img/linkedin-light.svg" width="44" alt="LinkedIn"></picture></a>
 <a href="https://x.com/ayush_1010_"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/x-dark.svg"><img src="./img/x-light.svg" width="44" alt="X"></picture></a>
 <a href="https://huggingface.co/ayushhh1010"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/huggingface-dark.svg"><img src="./img/huggingface-light.svg" width="44" alt="Hugging Face"></picture></a>
